@@ -1,4 +1,4 @@
-// Sticky-nav state, trailer, scroll reveals, current year.
+// Sticky-nav state, moving hero, trailer, scroll reveals, current year.
 
 (function () {
   'use strict';
@@ -13,6 +13,68 @@
     };
     setStuck();
     window.addEventListener('scroll', setStuck, { passive: true });
+  }
+
+  // The hero picture moves: a silent 14-second loop recorded from the game's title screen, faded in over the
+  // still. Visitors who turn motion off, save data or have a slow connection keep the still.
+  var media = document.getElementById('hero-media');
+  var link = navigator.connection || {};
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches || link.saveData || /2g|3g/.test(link.effectiveType || '');
+  if (media && !still) {
+    var small = window.matchMedia('(max-width: 860px)');
+    var icons = {
+      pause: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3.6v12H3zM9.4 2H13v12H9.4z"/></svg>',
+      play: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 1.8v12.4L14 8z"/></svg>'
+    };
+    var video = null, stopped = false, seen = true;
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'hero__motion';
+    button.hidden = true;
+    var label = function () {
+      button.innerHTML = stopped ? icons.play : icons.pause;
+      button.setAttribute('aria-label', stopped ? 'Play background motion' : 'Pause background motion');
+    };
+    var run = function () {
+      if (!video) return;
+      if (stopped || !seen) { video.pause(); return; }
+      var started = video.play();
+      // Some phones refuse to play while saving battery. The still stays, so drop the button too.
+      if (started) started.catch(function (error) { if (error.name === 'NotAllowedError') { button.hidden = true; } });
+    };
+    var load = function () {
+      if (video) video.remove();
+      var size = small.matches ? '-small' : '';
+      video = document.createElement('video');
+      video.muted = true;
+      video.loop = true;
+      video.playsInline = true;
+      video.preload = 'auto';
+      video.tabIndex = -1;
+      video.disablePictureInPicture = true;
+      video.setAttribute('muted', '');
+      video.setAttribute('playsinline', '');
+      video.setAttribute('aria-hidden', 'true');
+      [['/assets/hero-loop' + size + '-av1.mp4', size ? 'av01.0.05M.08' : 'av01.0.08M.08'],
+       ['/assets/hero-loop' + size + '.mp4', size ? 'avc1.64001F' : 'avc1.640028']].forEach(function (file) {
+        var source = document.createElement('source');
+        source.src = file[0];
+        source.type = 'video/mp4; codecs="' + file[1] + '"';
+        video.appendChild(source);
+      });
+      video.addEventListener('playing', function () { this.classList.add('is-on'); button.hidden = false; });
+      media.appendChild(video);
+      run();
+    };
+    label();
+    button.addEventListener('click', function () { stopped = !stopped; label(); run(); });
+    media.parentNode.appendChild(button);
+    // Wait until the page itself has loaded, so the video never slows it down.
+    if (document.readyState === 'complete') load(); else window.addEventListener('load', load);
+    if (small.addEventListener) small.addEventListener('change', load);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) { seen = entries[entries.length - 1].isIntersecting; run(); }).observe(media);
+    }
   }
 
   // The trailer loads from YouTube only when someone asks for it. Without this script the link opens YouTube.
