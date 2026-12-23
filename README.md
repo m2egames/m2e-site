@@ -6,7 +6,7 @@ Static HTML/CSS/JS. No build step, no dependencies.
 
 ```
 index.html      single page, in this order: Last Crew Out, the six rounds, trailer and prices,
-                what's next and sign-up, Out There, about M2E, careers
+                what's next and sign-up, Out There, the team, about M2E, careers
 thanks.html     sign-up confirmation (noindex)
 styles.css      all styling; palette variables at the top of the file
 script.js       sticky nav, trailer player, scroll reveals, footer year
@@ -23,6 +23,8 @@ The page leads with the game you can play today, then what comes next, then the 
 - **Season 2 comes out:** change the "What's next" heading, the timeline, the full-game card and the
   "Season 2 pictures" note, and add its six rounds to the round list.
 - **Steam page opens:** link it from the timeline and add a Steam button to the hero.
+- **Someone joins or leaves:** edit the list under `id="team"` in `index.html`, and the 12 and 13 in
+  its headline and last line. Ask before adding a name.
 - **Pictures:** give a new picture a new file name. Everything in `assets/` is cached for a year.
 - **`styles.css` or `script.js`:** raise the `?v=` number in `index.html` and `thanks.html`, so
   visitors don't get an old copy.
