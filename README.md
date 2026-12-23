@@ -9,7 +9,7 @@ index.html      single page, in this order: Last Crew Out, the six rounds, trail
                 what's next and sign-up, Out There, the team, about M2E, careers
 thanks.html     sign-up confirmation (noindex)
 styles.css      all styling; palette variables at the top of the file
-script.js       sticky nav, trailer player, scroll reveals, footer year
+script.js       sticky nav, moving hero, trailer player, scroll reveals, footer year
 assets/         pictures, logo, share card
 netlify.toml    publish dir, security headers, asset caching
 ```
@@ -25,6 +25,9 @@ The page leads with the game you can play today, then what comes next, then the 
 - **Steam page opens:** link it from the timeline and add a Steam button to the hero.
 - **Someone joins or leaves:** edit the list under `id="team"` in `index.html`, and the 12 and 13 in
   its headline and last line. Ask before adding a name.
+- **The moving hero:** `hero-loop*.mp4` is a silent 14-second loop recorded from the game's title screen
+  (AV1, with H.264 for older browsers, and a tighter crop for phones). `hero-ship*.webp` is its first
+  frame. Replace them together, so the still and the video line up.
 - **Pictures:** give a new picture a new file name. Everything in `assets/` is cached for a year.
 - **`styles.css` or `script.js`:** raise the `?v=` number in `index.html` and `thanks.html`, so
   visitors don't get an old copy.

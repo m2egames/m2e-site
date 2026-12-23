@@ -25,9 +25,9 @@
 
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/m2e-logo.png">
-<link rel="preload" as="image" type="image/webp" href="/assets/hero-lco.webp" media="(min-width: 861px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="/assets/hero-lco-small.webp" media="(max-width: 860px)" fetchpriority="high">
-<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="preload" as="image" type="image/webp" href="/assets/hero-ship.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/hero-ship-small.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css?v=6">
 <script>
 // Hide-then-reveal is opt-in via this class, so no-JS visitors get the page as-is.
 // The timer is a failsafe: if script.js never boots (blocked, 404, parse error)
@@ -110,10 +110,13 @@ window.__revealFailsafe = setTimeout(function () {
 
   <!-- ── Last Crew Out: what it is, in one look ───────────────────── -->
   <section class="hero" id="last-crew-out">
-    <picture class="hero__media">
-      <source media="(max-width: 860px)" srcset="/assets/hero-lco-small.webp" type="image/webp" width="1000" height="825">
-      <img src="/assets/hero-lco.webp" alt="A spacecraft with gold and silver tanks fires its engines above Mars." width="1920" height="1080" fetchpriority="high">
-    </picture>
+    <!-- script.js fades a moving version in over this picture. -->
+    <div class="hero__media" id="hero-media">
+      <picture>
+        <source media="(max-width: 860px)" srcset="/assets/hero-ship-small.webp" type="image/webp" width="1000" height="824">
+        <img src="/assets/hero-ship.webp" alt="A spacecraft with gold and silver tanks fires its engines above Mars." width="1920" height="1080" fetchpriority="high">
+      </picture>
+    </div>
     <div class="wrap hero__inner">
       <p class="eyebrow">Out now on itch.io</p>
       <h1><span class="hero__name">Last Crew Out</span> <span class="hero__deal"><span>100 crews. One ship.</span> <span>The last crew out keeps it.</span></span></h1>
@@ -497,6 +500,6 @@ window.__revealFailsafe = setTimeout(function () {
   </div>
 </footer>
 
-<script src="/script.js?v=4" defer></script>
+<script src="/script.js?v=5" defer></script>
 </body>
 </html>
