@@ -1,4 +1,4 @@
-// Sticky-nav state, scroll reveals, current year.
+// Sticky-nav state, trailer, scroll reveals, current year.
 
 (function () {
   'use strict';
@@ -13,6 +13,25 @@
     };
     setStuck();
     window.addEventListener('scroll', setStuck, { passive: true });
+  }
+
+  // The trailer loads from YouTube only when someone asks for it. Without this script the link opens YouTube.
+  var trailer = document.getElementById('trailer');
+  if (trailer) {
+    trailer.addEventListener('click', function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      var box = document.createElement('div');
+      box.className = 'trailer is-playing';
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + trailer.dataset.video + '?autoplay=1&rel=0';
+      frame.title = 'Last Crew Out trailer';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      box.appendChild(frame);
+      trailer.replaceWith(box);
+      frame.focus();
+    });
   }
 
   var year = document.getElementById('year');

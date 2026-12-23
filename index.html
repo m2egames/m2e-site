@@ -3,28 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mission To Enceladus, Inc. — Simulation software and immersive games</title>
-<meta name="description" content="M2E builds simulation software and immersive space games grounded in real physics. Currently in development: Out There, a cooperative science-based space simulation.">
+<title>Last Crew Out and more space games | M2E Games</title>
+<meta name="description" content="100 crews race from Mars to Jupiter. The last crew out keeps the ship. Play the first two rounds free in your browser. A space game by M2E, Mission To Enceladus, Inc.">
 <link rel="canonical" href="https://m2e.games/">
 <meta name="theme-color" content="#060d1a">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Mission To Enceladus, Inc.">
-<meta property="og:title" content="Mission To Enceladus, Inc.">
-<meta property="og:description" content="Building simulation software and immersive games to explore the cosmos.">
+<meta property="og:site_name" content="M2E Games">
+<meta property="og:title" content="Last Crew Out: 100 crews, one ship">
+<meta property="og:description" content="Six rounds from Mars to Jupiter. The last crew out keeps the ship. The first two rounds are free in your browser.">
 <meta property="og:url" content="https://m2e.games/">
-<meta property="og:image" content="https://m2e.games/assets/og-image.jpg">
+<meta property="og:image" content="https://m2e.games/assets/og-last-crew-out.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Last Crew Out: a spacecraft fires its engines above Mars.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mission To Enceladus, Inc.">
-<meta name="twitter:description" content="Building simulation software and immersive games to explore the cosmos.">
-<meta name="twitter:image" content="https://m2e.games/assets/og-image.jpg">
+<meta name="twitter:site" content="@m2egames">
+<meta name="twitter:title" content="Last Crew Out: 100 crews, one ship">
+<meta name="twitter:description" content="Six rounds from Mars to Jupiter. The last crew out keeps the ship. The first two rounds are free in your browser.">
+<meta name="twitter:image" content="https://m2e.games/assets/og-last-crew-out.jpg">
 
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/assets/favicon.svg">
-<link rel="preload" as="image" href="/assets/hero-ice-plant.jpg" fetchpriority="high">
-<link rel="stylesheet" href="/styles.css">
+<link rel="apple-touch-icon" href="/assets/m2e-logo.png">
+<link rel="preload" as="image" type="image/webp" href="/assets/hero-lco.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/hero-lco-small.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css?v=4">
 <script>
 // Hide-then-reveal is opt-in via this class, so no-JS visitors get the page as-is.
 // The timer is a failsafe: if script.js never boots (blocked, 404, parse error)
@@ -38,23 +41,40 @@ window.__revealFailsafe = setTimeout(function () {
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Mission To Enceladus, Inc.",
-  "alternateName": "M2E",
-  "url": "https://m2e.games/",
-  "logo": "https://m2e.games/assets/og-image.jpg",
-  "description": "Mission To Enceladus (M2E) builds simulation software and immersive space-themed games grounded in real-world physics.",
-  "parentOrganization": { "@type": "Organization", "name": "Space Ocean Corp" },
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Brownsville",
-    "addressRegion": "TX",
-    "addressCountry": "US"
-  },
-  "sameAs": [
-    "https://www.linkedin.com/company/mission-to-enceladus-inc/",
-    "https://www.youtube.com/@m2egames",
-    "https://x.com/m2egames"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://m2e.games/#m2e",
+      "name": "Mission To Enceladus, Inc.",
+      "alternateName": ["M2E", "M2E Games"],
+      "url": "https://m2e.games/",
+      "logo": "https://m2e.games/assets/m2e-logo.png",
+      "description": "Mission To Enceladus (M2E) builds simulation software and immersive space-themed games grounded in real-world physics.",
+      "parentOrganization": { "@type": "Organization", "name": "Space Ocean Corp" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brownsville",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/mission-to-enceladus-inc/",
+        "https://www.youtube.com/@m2egames",
+        "https://x.com/m2egames",
+        "https://m2egames.itch.io/"
+      ]
+    },
+    {
+      "@type": "VideoGame",
+      "name": "Last Crew Out",
+      "url": "https://m2egames.itch.io/last-crew-out",
+      "image": "https://m2e.games/assets/lco-cover-mars.jpg",
+      "description": "100 crews race from Mars to Jupiter. The last crew out keeps the ship.",
+      "genre": ["Action", "Space"],
+      "gamePlatform": "Web browser",
+      "playMode": "SinglePlayer",
+      "publisher": { "@id": "https://m2e.games/#m2e" }
+    }
   ]
 }
 </script>
@@ -76,207 +96,210 @@ window.__revealFailsafe = setTimeout(function () {
       <span class="brand__text">M2E</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="#studio">Studio</a>
       <a href="#last-crew-out">Last Crew Out</a>
-      <a href="#game">The Game</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#values">Values</a>
+      <a href="#next">What's next</a>
+      <a href="#out-there">Out There</a>
+      <a href="#about">About M2E</a>
       <a href="#careers">Careers</a>
     </nav>
-    <a class="btn btn--sm" href="#signup">Get updates</a>
+    <a class="btn btn--sm" href="https://m2egames.itch.io/last-crew-out-demo" target="_blank" rel="noopener">Play free</a>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- ── Hero ─────────────────────────────────────────────────────── -->
-  <section class="hero" id="top">
-    <div class="hero__media" aria-hidden="true">
-      <img src="/assets/hero-ice-plant.jpg" alt="" width="1920" height="1080" fetchpriority="high">
-    </div>
+  <!-- ── Last Crew Out: what it is, in one look ───────────────────── -->
+  <section class="hero" id="last-crew-out">
+    <picture class="hero__media">
+      <source media="(max-width: 860px)" srcset="/assets/hero-lco-small.webp" type="image/webp" width="1000" height="825">
+      <img src="/assets/hero-lco.webp" alt="A spacecraft with gold and silver tanks fires its engines above Mars." width="1920" height="1080" fetchpriority="high">
+    </picture>
     <div class="wrap hero__inner">
-      <p class="eyebrow reveal">Mission To Enceladus, Inc.</p>
-      <h1 class="reveal">Building simulation software and immersive games to explore the cosmos.</h1>
-      <p class="lede reveal">
-        We build worlds that obey real physics. M2E makes simulation tools and
-        cooperative space games where the science is the gameplay — not the set dressing.
+      <p class="eyebrow">Out now on itch.io</p>
+      <h1><span class="hero__name">Last Crew Out</span> <span class="hero__deal"><span>100 crews. One ship.</span> <span>The last crew out keeps it.</span></span></h1>
+      <p class="lede">
+        Drive, fly and drill through six rounds from Mars to Jupiter. After each one,
+        take the money and leave, or risk it all and fly on.
       </p>
-      <div class="hero__cta reveal">
-        <a class="btn" href="#signup">Get development updates</a>
-        <a class="btn btn--ghost" href="#game">See what we're building</a>
+      <div class="hero__cta">
+        <a class="btn btn--lg" href="https://m2egames.itch.io/last-crew-out-demo" target="_blank" rel="noopener">Play 2 rounds free</a>
+        <a class="btn btn--lg btn--ghost" href="https://m2egames.itch.io/last-crew-out" target="_blank" rel="noopener">Get the full game, $3.99</a>
       </div>
-      <p class="hero__meta reveal">Brownsville, Texas &nbsp;·&nbsp; A subsidiary of Space Ocean Corp</p>
-    </div>
-    <div class="hero__fade" aria-hidden="true"></div>
-  </section>
-
-  <!-- ── Studio ───────────────────────────────────────────────────── -->
-  <section class="section" id="studio">
-    <div class="wrap">
-      <p class="eyebrow">What we build</p>
-      <h2 class="section__title">Two products, one engine of curiosity.</h2>
-      <div class="cards cards--2">
-        <article class="card reveal">
-          <span class="card__num" aria-hidden="true">01</span>
-          <h3>Simulation software</h3>
-          <p>
-            Tools that model real-world physics faithfully enough to plan against —
-            orbital mechanics, thermal budgets, resource flows. Our first target is
-            Enceladus, Saturn's icy moon, and the problem of operating there.
-          </p>
-        </article>
-        <article class="card reveal">
-          <span class="card__num" aria-hidden="true">02</span>
-          <h3>Immersive space games</h3>
-          <p>
-            Interactive cosmic adventures that keep the science intact. Built for
-            people who want the challenge to be genuine, and for whom "close enough"
-            has never been close enough.
-          </p>
-        </article>
-      </div>
+      <p class="hero__meta">The demo plays in your browser. No download, no sign-up.</p>
     </div>
   </section>
 
-  <!-- ── Last Crew Out (out now, sold on itch.io) ─────────────────── -->
-  <section class="section" id="last-crew-out">
+  <!-- ── The six rounds ───────────────────────────────────────────── -->
+  <section class="section section--tight" id="rounds">
     <div class="wrap">
-      <div class="release">
-        <figure class="release__cover reveal">
-          <img src="/assets/lco-cover-mars.jpg" alt="Last Crew Out cover: a spacecraft with gold and silver tanks fires its engines above Mars, with the title in large white letters." width="1260" height="1000" loading="lazy" decoding="async">
-        </figure>
-        <div class="release__text">
-          <p class="eyebrow">Out now</p>
-          <h2 class="section__title">Last Crew Out</h2>
-          <p class="release__tag">100 crews race from Mars to Jupiter. The last crew out keeps the ship.</p>
-          <p class="section__sub">Six rounds of driving and flying, over places drawn from real NASA, USGS and ESA data. It plays in your browser on PC, with keyboard, gamepad or flight stick.</p>
-          <div class="hero__cta">
-            <a class="btn" href="https://m2egames.itch.io/last-crew-out-demo" target="_blank" rel="noopener">Play the free demo</a>
+      <p class="eyebrow">How it works</p>
+      <h2 class="section__title">Every round sends crews home.</h2>
+      <p class="section__sub">You are crew 77. Six rounds stand between you and the ship, and each one pays more than the last.</p>
+      <ol class="rounds">
+        <li class="round reveal">
+          <div class="round__pic">
+            <img src="/assets/round-1-mars.webp" alt="A tracked rover leaves a lit landing pad on Mars as a dust storm fills the sky." width="960" height="540" loading="lazy" decoding="async">
+            <p class="round__cut"><span class="sr-only">100 crews start, 50 go on.</span><span aria-hidden="true"><b>100</b> &rarr; <b>50</b></span></p>
           </div>
-          <div class="release__widget">
+          <div class="round__text">
+            <p class="round__place">Round 1 &middot; Mars</p>
+            <h3>Outrun the storm</h3>
+            <p class="round__rule">Haul the most ice, and be back on the pad when the storm hits.</p>
+            <p class="round__pay"><span>Pays</span> $10,000</p>
+          </div>
+          <span class="round__bar" style="--left:50%" aria-hidden="true"></span>
+        </li>
+        <li class="round reveal">
+          <div class="round__pic">
+            <img src="/assets/round-2-mars-orbit.webp" alt="A spacecraft approaches a broken ring-shaped station above Mars." width="960" height="540" loading="lazy" decoding="async">
+            <p class="round__cut"><span class="sr-only">50 crews start, 25 go on.</span><span aria-hidden="true"><b>50</b> &rarr; <b>25</b></span></p>
+          </div>
+          <div class="round__text">
+            <p class="round__place">Round 2 &middot; Mars orbit</p>
+            <h3>Strip the wreck</h3>
+            <p class="round__rule">Hook pods into a chain and tow it through the gate. Longer chains pay more and snap sooner.</p>
+            <p class="round__pay"><span>Pays</span> $25,000</p>
+          </div>
+          <span class="round__bar" style="--left:25%" aria-hidden="true"></span>
+        </li>
+        <li class="round reveal">
+          <div class="round__pic">
+            <img src="/assets/round-3-phobos.webp" alt="A spacecraft skims the surface of Phobos through a ring of lights, with Mars behind." width="960" height="540" loading="lazy" decoding="async">
+            <p class="round__cut"><span class="sr-only">25 crews start, 12 go on.</span><span aria-hidden="true"><b>25</b> &rarr; <b>12</b></span></p>
+          </div>
+          <div class="round__text">
+            <p class="round__place">Round 3 &middot; Phobos</p>
+            <h3>How low will you go?</h3>
+            <p class="round__rule">Fly around the moon. The lower you fly, the faster you score. Three scrapes and you’re out.</p>
+            <p class="round__pay"><span>Pays</span> $50,000</p>
+          </div>
+          <span class="round__bar" style="--left:12%" aria-hidden="true"></span>
+        </li>
+        <li class="round reveal">
+          <div class="round__pic">
+            <img src="/assets/round-4-asteroid.webp" alt="A drill rig glows as it cuts into an asteroid." width="960" height="540" loading="lazy" decoding="async">
+            <p class="round__cut"><span class="sr-only">12 crews start, 6 go on.</span><span aria-hidden="true"><b>12</b> &rarr; <b>6</b></span></p>
+          </div>
+          <div class="round__text">
+            <p class="round__place">Round 4 &middot; The asteroid belt</p>
+            <h3>Pick your rock</h3>
+            <p class="round__rule">Every rock has a price, from $1 to $1,000,000. Drill it, and let go before it breaks.</p>
+            <p class="round__pay"><span>Pays</span> $100,000</p>
+          </div>
+          <span class="round__bar" style="--left:6%" aria-hidden="true"></span>
+        </li>
+        <li class="round reveal">
+          <div class="round__pic">
+            <img src="/assets/round-5-ceres.webp" alt="Rovers shove each other across the gray surface of Ceres near a lit boundary line." width="960" height="540" loading="lazy" decoding="async">
+            <p class="round__cut"><span class="sr-only">6 crews start, 3 go on.</span><span aria-hidden="true"><b>6</b> &rarr; <b>3</b></span></p>
+          </div>
+          <div class="round__text">
+            <p class="round__place">Round 5 &middot; Ceres</p>
+            <h3>Last to leave the circle</h3>
+            <p class="round__rule">The circle shrinks. Stay inside it, and push everyone else out.</p>
+            <p class="round__pay"><span>Pays</span> $250,000</p>
+          </div>
+          <span class="round__bar" style="--left:3%" aria-hidden="true"></span>
+        </li>
+        <li class="round round--final reveal">
+          <div class="round__pic">
+            <img src="/assets/round-6-jupiter.webp" alt="Three spacecraft dive through the tan clouds of Jupiter." width="960" height="540" loading="lazy" decoding="async">
+            <p class="round__cut"><span class="sr-only">3 crews start, 1 keeps the ship.</span><span aria-hidden="true"><b>3</b> &rarr; <b>1</b></span></p>
+          </div>
+          <div class="round__text">
+            <p class="round__place">Round 6 &middot; Jupiter</p>
+            <h3>Last to pull up</h3>
+            <p class="round__rule">Three ships dive into the clouds. The last to pull up, and live, wins.</p>
+            <p class="round__pay"><span>Pays</span> $1,000,000 and the ship</p>
+          </div>
+          <span class="round__bar" style="--left:1%" aria-hidden="true"></span>
+        </li>
+      </ol>
+      <div class="offer reveal">
+        <p class="offer__ask">After every round, you choose.</p>
+        <p class="offer__side"><b>Take the money</b> Leave with everything in the bank.</p>
+        <p class="offer__or" aria-hidden="true">or</p>
+        <p class="offer__side offer__side--on"><b>Fly on</b> Put it all at stake for a bigger prize.</p>
+      </div>
+      <p class="note">Prize money is part of the game. No real money is paid out.</p>
+    </div>
+  </section>
+
+  <!-- ── Trailer and ways to play ─────────────────────────────────── -->
+  <section class="section section--tight section--alt" id="play">
+    <div class="wrap">
+      <div class="watch">
+        <div>
+        <a class="trailer" id="trailer" href="https://www.youtube.com/watch?v=6KiJMLuKJ7w" data-video="6KiJMLuKJ7w" target="_blank" rel="noopener">
+          <img src="/assets/trailer-poster.webp" alt="Last Crew Out trailer" width="1280" height="720" loading="lazy" decoding="async">
+          <span class="trailer__play" aria-hidden="true"></span>
+          <span class="trailer__label">Watch the trailer, 46 seconds</span>
+        </a>
+          <dl class="how">
+            <div><dt>Play with</dt><dd>Keyboard and mouse, an Xbox, PlayStation or Nintendo controller, a flight stick, or touch</dd></div>
+            <div><dt>One contest</dt><dd>About 15 minutes</dd></div>
+            <div><dt>Difficulty</dt><dd>Relaxed, Standard or Hard</dd></div>
+          </dl>
+        </div>
+        <div>
+          <p class="eyebrow">Ways to play</p>
+          <h2 class="section__title">Start free. Finish it for $3.99.</h2>
+          <div class="deals">
+            <article class="deal">
+              <h3>Free demo <span>$0</span></h3>
+              <p>Rounds 1 and 2, Mars and Mars orbit. Plays in your browser right away.</p>
+              <a class="btn" href="https://m2egames.itch.io/last-crew-out-demo" target="_blank" rel="noopener">Play free</a>
+            </article>
+            <article class="deal deal--full">
+              <h3>Full game <span>$3.99</span></h3>
+              <p>All six rounds. Download it once and play offline. Season 2 is included, free, when it lands in January.</p>
+              <a class="btn btn--ghost" href="https://m2egames.itch.io/last-crew-out" target="_blank" rel="noopener">Get the full game</a>
+            </article>
+          </div>
+          <div class="buy">
             <iframe src="https://itch.io/embed/5702411?bg_color=08132a&amp;fg_color=eaf3ff&amp;link_color=21c7f5&amp;border_color=1f3a5c" width="552" height="167" loading="lazy" title="Buy Last Crew Out on itch.io"><a href="https://m2egames.itch.io/last-crew-out">Last Crew Out by M2E Games on itch.io</a></iframe>
           </div>
         </div>
       </div>
-      <div class="release__shots">
-        <figure class="shot reveal">
-          <img src="/assets/lco-mars.jpg" alt="A rover drives across rust-colored ground in Jezero crater, with a dust storm wall on the horizon." width="960" height="540" loading="lazy" decoding="async">
-          <figcaption>Mars, Jezero crater</figcaption>
-        </figure>
-        <figure class="shot reveal">
-          <img src="/assets/lco-drill.jpg" alt="A drill rig glows as it cuts into an asteroid, with the money on board shown below." width="960" height="540" loading="lazy" decoding="async">
-          <figcaption>The asteroid belt</figcaption>
-        </figure>
-        <figure class="shot reveal">
-          <img src="/assets/lco-jupiter.jpg" alt="Three spacecraft dive through tan storm clouds in Jupiter's atmosphere." width="960" height="540" loading="lazy" decoding="async">
-          <figcaption>Jupiter</figcaption>
-        </figure>
-      </div>
     </div>
   </section>
 
-  <!-- ── The game ─────────────────────────────────────────────────── -->
-  <section class="section section--feature" id="game">
-    <div class="feature__bg" aria-hidden="true">
-      <img src="/assets/art-fleet.jpg" alt="" width="896" height="783" loading="lazy">
-    </div>
-    <div class="wrap feature__inner">
-      <p class="eyebrow">In development</p>
-      <h2 class="feature__title">Out&nbsp;There</h2>
-      <p class="feature__tag">A cooperative space simulation.</p>
-      <blockquote class="quote reveal">
-        Build the cosmos in harmony. Not in conquest — united in exploration,
-        driven by knowledge.
-      </blockquote>
-      <p class="feature__body reveal">
-        Most space sims hand you a weapon. <em>Out There</em> hands you a problem.
-        Progress comes from cooperation, engineering and shared construction, on a
-        persistent world that keeps what you build long after you log off.
-      </p>
-
-      <ul class="pillars">
-        <li class="pillar reveal">
-          <h3>Science-based mechanics</h3>
-          <p>Real physics and real math drive mission planning, resource collection and travel.</p>
-        </li>
-        <li class="pillar reveal">
-          <h3>Shared building projects</h3>
-          <p>Stations, infrastructure and terraforming — endeavors too large for any one player.</p>
-        </li>
-        <li class="pillar reveal">
-          <h3>Cooperative by design</h3>
-          <p>No combat, no resource theft. Specialization and trust are the progression system.</p>
-        </li>
-        <li class="pillar reveal">
-          <h3>A persistent legacy</h3>
-          <p>Every contribution stays in the world, shaping it for the players who arrive next.</p>
-        </li>
-      </ul>
-
-      <div class="statusbar reveal">
-        <span class="status"><span class="dot" aria-hidden="true"></span>Status: in development</span>
-        <span class="status">Built on Unreal&nbsp;Engine&nbsp;5</span>
-        <span class="status">PC &nbsp;·&nbsp; Early Access planned</span>
-      </div>
-      <p class="note">
-        We're keeping most of it under wraps for now. Sign up below and you'll hear
-        it from us first.
-      </p>
-    </div>
-  </section>
-
-  <!-- ── Gallery ──────────────────────────────────────────────────── -->
-  <section class="section" id="gallery">
+  <!-- ── What's next ──────────────────────────────────────────────── -->
+  <section class="section section--tight" id="next">
     <div class="wrap">
-      <p class="eyebrow">Gallery</p>
-      <h2 class="section__title">Concept art &amp; pre-alpha renders.</h2>
-      <p class="section__sub">Work in progress. Not representative of final gameplay.</p>
-      <div class="gallery">
-        <figure class="shot shot--wide reveal">
-          <img src="/assets/art-isru-plant.jpg" alt="Propellant production plant standing on an ice sheet, with solar arrays and cryogenic tanks reflected in the surface." width="1600" height="900" loading="lazy" decoding="async">
-          <figcaption>Surface propellant plant — concept</figcaption>
+      <p class="eyebrow">What's next</p>
+      <h2 class="section__title">Season 2 lands in January.</h2>
+      <p class="section__sub">Six new rounds, from the lava of Io to the vents of Enceladus. It’s a free update for everyone who owns Last Crew Out.</p>
+      <div class="season">
+        <figure class="shot season__main reveal">
+          <img src="/assets/season-2-io.webp" alt="Rovers race beside a lake of lava on Io, with Jupiter low over the hills." width="1600" height="900" loading="lazy" decoding="async">
+          <figcaption><b>Io</b> Race around a lava lake. Every lap, the last crew is out.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <img src="/assets/art-orbital-habitat.jpg" alt="A faceted spherical habitat with glowing docking rings, in low orbit above a cratered icy moon." width="1000" height="1000" loading="lazy" decoding="async">
-          <figcaption>Orbital habitat — concept</figcaption>
+          <img src="/assets/season-2-titan.webp" alt="Landers cling to a lit buoy on an orange sea on Titan." width="960" height="540" loading="lazy" decoding="async">
+          <figcaption><b>Titan</b> Hold on to the buoy. Last to let go.</figcaption>
         </figure>
         <figure class="shot reveal">
-          <img src="/assets/art-ice-descent.jpg" alt="A descent vehicle firing thrusters into an ice shelf, melting a circular pool of open water beneath it." width="1000" height="1000" loading="lazy" decoding="async">
-          <figcaption>Ice-shelf descent — concept</figcaption>
-        </figure>
-        <figure class="shot shot--wide reveal">
-          <img src="/assets/art-surface-base.jpg" alt="Linked pressurised habitat modules mounted on skids across a reflective ice plain under a black sky." width="1600" height="900" loading="lazy" decoding="async">
-          <figcaption>Habitat modules — pre-alpha render</figcaption>
+          <img src="/assets/season-2-enceladus.webp" alt="Three small craft descend a glowing crack in the ice of Enceladus." width="960" height="540" loading="lazy" decoding="async">
+          <figcaption><b>Enceladus</b> Down the vent, and out before it erupts.</figcaption>
         </figure>
       </div>
-    </div>
-  </section>
 
-  <!-- ── Values ───────────────────────────────────────────────────── -->
-  <section class="section section--alt" id="values">
-    <div class="wrap">
-      <p class="eyebrow">Our values</p>
-      <h2 class="section__title">Imaginative, collaborative, intellectually honest.</h2>
-      <ul class="values">
-        <li class="value reveal"><h3>Cooperation</h3><p>Teamwork and collaboration toward shared goals — in the game, and in the studio.</p></li>
-        <li class="value reveal"><h3>Innovation</h3><p>Cutting-edge technology paired with realistic, science-based mechanics.</p></li>
-        <li class="value reveal"><h3>Community</h3><p>A global community of people who share a genuine passion for exploration.</p></li>
-        <li class="value reveal"><h3>Progression</h3><p>Systems that assist new players and make advancement inclusive by default.</p></li>
-        <li class="value reveal"><h3>Responsibility</h3><p>Fair play, ethics, and environmental consciousness in how we build and operate.</p></li>
-      </ul>
-    </div>
-  </section>
+      <p class="note">Season 2 pictures are from the version we’re testing now.</p>
 
-  <!-- ── Signup ───────────────────────────────────────────────────── -->
-  <section class="section section--signup" id="signup">
-    <div class="wrap wrap--narrow">
-      <p class="eyebrow">Stay in the loop</p>
-      <h2 class="section__title">Get development updates.</h2>
-      <p class="section__sub">
-        Occasional dispatches on <em>Out There</em> and the studio. No noise, and
-        never your address to anyone else.
-      </p>
+      <ol class="road">
+        <li class="road__stop is-now"><p class="road__when">Now</p><h3>Season 1 on itch.io</h3><p>Six rounds, Mars to Jupiter, for $3.99.</p></li>
+        <li class="road__stop"><p class="road__when">January 2027</p><h3>Season 2</h3><p>Twelve rounds in all. Free if you own the game. The price goes up when it arrives.</p></li>
+        <li class="road__stop"><p class="road__when">February 2027</p><h3>Steam</h3><p>Our planned release on Steam, for PC.</p></li>
+        <li class="road__stop"><p class="road__when">After that</p><h3>More games</h3><p><a href="#out-there">Out There</a> is in development now, and more will follow.</p></li>
+      </ol>
 
+      <div class="join" id="signup">
+        <div>
+          <h2>Hear it first.</h2>
+          <p>We’ll email you when Season 2 lands, when we’re on Steam, and when there’s news of our next games.</p>
+        </div>
+        <div>
       <form
         class="signup"
         name="updates"
@@ -301,38 +324,126 @@ window.__revealFailsafe = setTimeout(function () {
         >
         <button class="btn" type="submit">Sign&nbsp;up</button>
       </form>
-
-      <p class="fineprint">Unsubscribe any time.</p>
+          <p class="fineprint">Unsubscribe any time. We never share your address.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ── Careers ──────────────────────────────────────────────────── -->
-  <section class="section" id="careers">
+  <!-- ── Out There ────────────────────────────────────────────────── -->
+  <section class="section section--feature" id="out-there">
+    <div class="feature__bg" aria-hidden="true">
+      <img src="/assets/art-fleet.jpg" alt="" width="896" height="783" loading="lazy">
+    </div>
+    <div class="wrap feature__inner" id="game">
+      <p class="eyebrow">In development</p>
+      <h2 class="feature__title">Out&nbsp;There</h2>
+      <p class="feature__tag">A cooperative space simulation.</p>
+      <p class="feature__body reveal">
+        Most space sims hand you a weapon. <em>Out There</em> hands you a problem.
+        Progress comes from cooperation, engineering and shared construction, on a
+        persistent world that keeps what you build long after you log off.
+      </p>
+
+      <ul class="pillars">
+        <li class="pillar reveal">
+          <h3>Science-based mechanics</h3>
+          <p>Real physics and real math drive mission planning, resource collection and travel.</p>
+        </li>
+        <li class="pillar reveal">
+          <h3>Shared building projects</h3>
+          <p>Stations, infrastructure and terraforming: endeavors too large for any one player.</p>
+        </li>
+        <li class="pillar reveal">
+          <h3>Cooperative by design</h3>
+          <p>No combat, no resource theft. Specialization and trust are the progression system.</p>
+        </li>
+        <li class="pillar reveal">
+          <h3>A persistent legacy</h3>
+          <p>Every contribution stays in the world, shaping it for the players who arrive next.</p>
+        </li>
+      </ul>
+
+      <div class="statusbar reveal">
+        <span class="status"><span class="dot" aria-hidden="true"></span>In development</span>
+        <span class="status">Built on Unreal&nbsp;Engine&nbsp;5</span>
+        <span class="status">PC &nbsp;&middot;&nbsp; Early Access planned</span>
+      </div>
+
+      <div id="gallery">
+      <div class="gallery">
+        <figure class="shot reveal">
+          <img src="/assets/art-isru-plant.jpg" alt="Propellant production plant standing on an ice sheet, with solar arrays and cryogenic tanks reflected in the surface." width="1600" height="900" loading="lazy" decoding="async">
+          <figcaption>Surface propellant plant (concept)</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="/assets/art-orbital-habitat.jpg" alt="A faceted spherical habitat with glowing docking rings, in low orbit above a cratered icy moon." width="1000" height="1000" loading="lazy" decoding="async">
+          <figcaption>Orbital habitat (concept)</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="/assets/art-ice-descent.jpg" alt="A descent vehicle firing thrusters into an ice shelf, melting a circular pool of open water beneath it." width="1000" height="1000" loading="lazy" decoding="async">
+          <figcaption>Ice-shelf descent (concept)</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="/assets/art-surface-base.jpg" alt="Linked pressurized habitat modules mounted on skids across a reflective ice plain under a black sky." width="1600" height="900" loading="lazy" decoding="async">
+          <figcaption>Habitat modules (pre-alpha render)</figcaption>
+        </figure>
+      </div>
+      </div>
+      <p class="note">Concept art and pre-alpha renders. Work in progress, not representative of final gameplay.</p>
+    </div>
+  </section>
+
+  <!-- ── About M2E ────────────────────────────────────────────────── -->
+  <section class="section" id="about">
     <div class="wrap">
-      <div class="split">
+      <div class="split" id="studio">
         <div>
-          <p class="eyebrow">Careers</p>
-          <h2 class="section__title">Build the cosmos with us.</h2>
+          <p class="eyebrow">About M2E</p>
+          <h2 class="section__title">Mission To Enceladus, Inc.</h2>
+          <p class="about__lead">We build simulation software and immersive games to explore the cosmos.</p>
           <p class="section__sub">
-            We're a team in Brownsville, Texas, combining game design, cloud
-            infrastructure, creative direction and scientific accuracy. If a
-            physically honest universe sounds like the right problem, we'd like to
-            hear from you.
+            Our games start from real places and real science, for people who want the
+            challenge to be genuine. The same work goes into tools that model orbital
+            mechanics, thermal budgets and resource flows faithfully enough to plan
+            against. Our first target is Enceladus, Saturn’s icy moon, and the problem
+            of operating there.
           </p>
-          <div class="hero__cta">
-            <a class="btn" href="https://wellfound.com/company/mission-to-enceladus/jobs" target="_blank" rel="noopener">Open roles on Wellfound</a>
-            <a class="btn btn--ghost" href="mailto:missiontoenceladus@gmail.com">missiontoenceladus@gmail.com</a>
-          </div>
         </div>
         <aside class="factbox reveal">
-          <h3>Mission To Enceladus, Inc.</h3>
+          <h3>At a glance</h3>
           <dl>
+            <div><dt>Out now</dt><dd>Last Crew Out</dd></div>
+            <div><dt>In development</dt><dd>Season 2 &middot; Out There</dd></div>
             <div><dt>Headquarters</dt><dd>Brownsville, Texas</dd></div>
-            <div><dt>Industry</dt><dd>Mobile &amp; PC gaming</dd></div>
             <div><dt>Parent</dt><dd>Space Ocean Corp</dd></div>
-            <div><dt>Focus</dt><dd>Simulation software · immersive games</dd></div>
           </dl>
         </aside>
+      </div>
+
+      <div id="values">
+      <ul class="values">
+        <li class="value reveal"><h3>Cooperation</h3><p>Teamwork and collaboration toward shared goals, in the game and in the studio.</p></li>
+        <li class="value reveal"><h3>Innovation</h3><p>Cutting-edge technology paired with realistic, science-based mechanics.</p></li>
+        <li class="value reveal"><h3>Community</h3><p>A global community of people who share a genuine passion for exploration.</p></li>
+        <li class="value reveal"><h3>Progression</h3><p>Systems that assist new players and make advancement inclusive by default.</p></li>
+        <li class="value reveal"><h3>Responsibility</h3><p>Fair play, ethics, and environmental consciousness in how we build and operate.</p></li>
+      </ul>
+      </div>
+
+      <div class="careers" id="careers">
+        <div>
+          <h2>Build the cosmos with us.</h2>
+          <p>
+            We’re a team in Brownsville, Texas, combining game design, art, music, cloud
+            infrastructure and scientific accuracy. If a physically honest universe
+            sounds like the right problem, we’d like to hear from you.
+          </p>
+        </div>
+        <div class="hero__cta">
+          <a class="btn" href="https://wellfound.com/company/mission-to-enceladus/jobs" target="_blank" rel="noopener">Open roles</a>
+          <a class="btn btn--ghost" href="mailto:missiontoenceladus@gmail.com">Email us</a>
+        </div>
       </div>
     </div>
   </section>
@@ -346,18 +457,24 @@ window.__revealFailsafe = setTimeout(function () {
       <p class="footer__note">Building simulation software and immersive games to explore the cosmos.</p>
     </div>
     <nav class="footer__links" aria-label="Footer">
-      <a href="https://www.linkedin.com/company/mission-to-enceladus-inc/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://m2egames.itch.io/last-crew-out" target="_blank" rel="noopener">itch.io</a>
       <a href="https://www.youtube.com/@m2egames" target="_blank" rel="noopener">YouTube</a>
       <a href="https://x.com/m2egames" target="_blank" rel="noopener">X</a>
+      <a href="https://www.linkedin.com/company/mission-to-enceladus-inc/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="mailto:missiontoenceladus@gmail.com">missiontoenceladus@gmail.com</a>
       <a href="#top">Back to top</a>
     </nav>
   </div>
   <div class="wrap footer__legal">
     <p>&copy; <span id="year">2026</span> Mission To Enceladus, Inc. All rights reserved. Concept art and renders are work in progress.</p>
+    <p>
+      Places in Last Crew Out are drawn from public NASA, USGS and ESA data. Our games are not made or endorsed by any of
+      those agencies. Jupiter map: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope</a>,
+      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, reduced in size.
+    </p>
   </div>
 </footer>
 
-<script src="/script.js" defer></script>
+<script src="/script.js?v=4" defer></script>
 </body>
 </html>

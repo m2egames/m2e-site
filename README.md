@@ -5,13 +5,27 @@ Marketing site for **Mission To Enceladus, Inc. (M2E)** — a subsidiary of Spac
 Static HTML/CSS/JS. No build step, no dependencies.
 
 ```
-index.html      single page: hero, studio, game, gallery, values, signup, careers
-thanks.html     signup confirmation (noindex)
+index.html      single page, in this order: Last Crew Out, the six rounds, trailer and prices,
+                what's next and sign-up, Out There, about M2E, careers
+thanks.html     sign-up confirmation (noindex)
 styles.css      all styling; palette variables at the top of the file
-script.js       sticky nav, scroll reveals, footer year
-assets/         hero + gallery art, favicon, OG card
+script.js       sticky nav, trailer player, scroll reveals, footer year
+assets/         pictures, logo, share card
 netlify.toml    publish dir, security headers, asset caching
 ```
+
+The page leads with the game you can play today, then what comes next, then the company.
+
+## When something changes
+
+- **Price:** search `index.html` for `$3.99`. It appears in the hero button, the "Start free" heading,
+  the full-game card and the "Now" step of the timeline. The Buy Now box updates itself from itch.io.
+- **Season 2 comes out:** change the "What's next" heading, the timeline, the full-game card and the
+  "Season 2 pictures" note, and add its six rounds to the round list.
+- **Steam page opens:** link it from the timeline and add a Steam button to the hero.
+- **Pictures:** give a new picture a new file name. Everything in `assets/` is cached for a year.
+- **`styles.css` or `script.js`:** raise the `?v=` number in `index.html` and `thanks.html`, so
+  visitors don't get an old copy.
 
 ## Local preview
 
@@ -42,12 +56,11 @@ Public-facing material only. Deliberately **excluded** from the site: market
 sizing, revenue/DAU projections, funding round and budget allocation, the
 competitor comparison table, and infrastructure cost claims.
 
-Gallery images are concept art and pre-alpha renders, labelled as such.
+The *Out There* pictures are concept art and pre-alpha renders, labeled as such. The *Last Crew Out*
+pictures are frames from the game with its on-screen display hidden.
 
 ## Editing
 
-- Colours: CSS custom properties in the `:root` block of `styles.css`.
-- Email addresses (`hello@`, `careers@`) appear in `index.html` — update once the
-  domain's mail is live.
+- Colors: CSS custom properties in the `:root` block of `styles.css`.
 - The canonical URL, OG image URLs, `robots.txt` and `sitemap.xml` all assume
   `https://m2e.games/`. Search and replace if the domain changes.
