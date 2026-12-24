@@ -5,7 +5,7 @@ Marketing site for **Mission To Enceladus, Inc. (M2E)** — a subsidiary of Spac
 Static HTML/CSS/JS. No build step, no dependencies.
 
 ```
-index.html      single page, in this order: Last Crew Out, the six rounds, trailer and prices,
+index.html      single page, in this order: Last Crew Out, the twelve rounds, trailer and prices,
                 what's next and sign-up, Out There, the team, about M2E, careers
 thanks.html     sign-up confirmation (noindex)
 styles.css      all styling; palette variables at the top of the file
@@ -18,10 +18,10 @@ The page leads with the game you can play today, then what comes next, then the 
 
 ## When something changes
 
-- **Price:** search `index.html` for `$3.99`. It appears in the hero button, the "Start free" heading,
+- **Price:** search `index.html` for `$4.99`. It appears in the hero button, the "Start free" heading,
   the full-game card and the "Now" step of the timeline. The Buy Now box updates itself from itch.io.
-- **Season 2 comes out:** change the "What's next" heading, the timeline, the full-game card and the
-  "Season 2 pictures" note, and add its six rounds to the round list.
+- **A new season comes out:** add its rounds to the round list, and change the hero, the full-game card,
+  the "What's next" heading and the timeline.
 - **Steam page opens:** link it from the timeline and add a Steam button to the hero.
 - **Someone joins or leaves:** edit the list under `id="team"` in `index.html`, and the 12 and 13 in
   its headline and last line. Ask before adding a name.

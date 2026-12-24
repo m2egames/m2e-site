@@ -271,10 +271,13 @@ a:hover { color: var(--cyan-dim); }
   .hero__cta .btn { flex: 1 1 15rem; }
 }
 
-/* ── The six rounds ──────────────────────────────────────────────── */
+/* ── The twelve rounds ───────────────────────────────────────────── */
 
+.rounds__season { margin-top: 2.75rem; font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.rounds__season span { margin-left: .5rem; font-weight: 400; font-size: .72em; color: var(--ink-mid); }
+.rounds__season b { margin-left: .6rem; padding: .15em .6em; border-radius: var(--r); background: var(--ember); color: #160803; font: 700 .95rem/1.4 var(--sans); vertical-align: .2em; }
 .rounds {
-  list-style: none; padding: 0; margin: 2.75rem 0 0;
+  list-style: none; padding: 0; margin: 1.25rem 0 0;
   display: grid; gap: 1.25rem;
   grid-template-columns: repeat(3, 1fr);
 }
@@ -301,7 +304,7 @@ a:hover { color: var(--cyan-dim); }
 .round__cut b { color: var(--ink); }
 .round__text { flex: 1; display: flex; flex-direction: column; padding: 1.15rem 1.25rem 1.5rem; }
 .round__place { font-size: .88rem; color: var(--cyan-dim); }
-.round h3 { margin-top: .3rem; font-size: 1.3rem; }
+.round h4 { margin: .3rem 0 0; font-size: 1.3rem; line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
 .round__rule { margin-top: .5rem; color: var(--ink-mid); font-size: .97rem; line-height: 1.55; }
 .round__pay { margin-top: auto; padding-top: .9rem; font-weight: 700; color: #ffb27a; }
 .round__pay span { font-weight: 400; color: var(--ink-mid); }
@@ -395,13 +398,6 @@ a:hover { color: var(--cyan-dim); }
 @media (max-width: 480px) { .deals { grid-template-columns: 1fr; } }
 
 /* ── What's next ─────────────────────────────────────────────────── */
-
-.season { margin-top: 2.5rem; display: grid; gap: 1.25rem; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; }
-.season__main { grid-row: span 2; }
-.season .shot img { height: 100%; aspect-ratio: 16 / 9; filter: none; }
-.season .shot figcaption { font: 1rem/1.4 var(--sans); letter-spacing: 0; text-transform: none; color: var(--ink); padding-top: 3rem; }
-.season .shot figcaption b { display: block; font-family: var(--game); font-size: 1.45rem; }
-@media (max-width: 860px) { .season { grid-template-columns: 1fr; grid-template-rows: none; } .season__main { grid-row: auto; } }
 
 .road { list-style: none; padding: 0; margin: clamp(2.5rem, 5vw, 3.5rem) 0 0; display: grid; grid-template-columns: repeat(4, 1fr); }
 .road__stop { position: relative; padding: 1.6rem 1.5rem 0 0; border-top: 2px solid var(--line-hi); }
