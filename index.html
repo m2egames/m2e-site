@@ -3,31 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Last Crew Out and Mission To Enceladus | M2E Games</title>
-<meta name="description" content="100 crews race from Mars to Enceladus. The last crew out keeps the ship. Play the first two rounds free in your browser. A space game by M2E, Mission To Enceladus, Inc.">
+<title>Mission To Enceladus and Last Crew Out | M2E Games</title>
+<meta name="description" content="Haul ice on a moon of Saturn. Miss the lander, and you lose it all. Play the first two levels free in your browser. Space games by M2E, Mission To Enceladus, Inc.">
 <link rel="canonical" href="https://m2e.games/">
 <meta name="theme-color" content="#060d1a">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="M2E Games">
-<meta property="og:title" content="Last Crew Out: 100 crews, one ship">
-<meta property="og:description" content="Twelve rounds from Mars to Enceladus. The last crew out keeps the ship. The first two rounds are free in your browser.">
+<meta property="og:title" content="Mission To Enceladus: haul it, keep it">
+<meta property="og:description" content="Haul ice on a moon of Saturn. Miss the lander, and you lose it all. The first two levels are free in your browser.">
 <meta property="og:url" content="https://m2e.games/">
-<meta property="og:image" content="https://m2e.games/assets/og-last-crew-out.jpg">
+<meta property="og:image" content="https://m2e.games/assets/og-mission-to-enceladus.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Last Crew Out: a spacecraft fires its engines above Mars.">
+<meta property="og:image:alt" content="Mission To Enceladus: an astronaut lifts a huge block of ice in front of Saturn.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@m2egames">
-<meta name="twitter:title" content="Last Crew Out: 100 crews, one ship">
-<meta name="twitter:description" content="Twelve rounds from Mars to Enceladus. The last crew out keeps the ship. The first two rounds are free in your browser.">
-<meta name="twitter:image" content="https://m2e.games/assets/og-last-crew-out.jpg">
+<meta name="twitter:title" content="Mission To Enceladus: haul it, keep it">
+<meta name="twitter:description" content="Haul ice on a moon of Saturn. Miss the lander, and you lose it all. The first two levels are free in your browser.">
+<meta name="twitter:image" content="https://m2e.games/assets/og-mission-to-enceladus.jpg">
 
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/m2e-logo.png">
-<link rel="preload" as="image" type="image/webp" href="/assets/hero-ship.webp" media="(min-width: 861px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="/assets/hero-ship-small.webp" media="(max-width: 860px)" fetchpriority="high">
-<link rel="stylesheet" href="/styles.css?v=9">
+<link rel="preload" as="image" type="image/webp" href="/assets/mte-hero.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/mte-hero-small.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css?v=10">
 <script>
 // Hide-then-reveal is opt-in via this class, so no-JS visitors get the page as-is.
 // The timer is a failsafe: if script.js never boots (blocked, 404, parse error)
@@ -66,10 +66,10 @@ window.__revealFailsafe = setTimeout(function () {
     },
     {
       "@type": "VideoGame",
-      "name": "Last Crew Out",
-      "url": "https://m2egames.itch.io/last-crew-out",
-      "image": "https://m2e.games/assets/lco-cover-mars.jpg",
-      "description": "100 crews race from Mars to Enceladus. The last crew out keeps the ship.",
+      "name": "Mission To Enceladus",
+      "url": "https://m2egames.itch.io/mission-to-enceladus",
+      "image": "https://m2e.games/assets/mte-cover.webp",
+      "description": "Haul ice on a moon of Saturn. Miss the lander, and you lose it all.",
       "genre": ["Action", "Space"],
       "gamePlatform": "Web browser",
       "playMode": "SinglePlayer",
@@ -77,10 +77,10 @@ window.__revealFailsafe = setTimeout(function () {
     },
     {
       "@type": "VideoGame",
-      "name": "Mission To Enceladus",
-      "url": "https://m2egames.itch.io/mission-to-enceladus",
-      "image": "https://m2e.games/assets/mte-cover.webp",
-      "description": "Haul ice on a moon of Saturn. Miss the lander, and you lose it all.",
+      "name": "Last Crew Out",
+      "url": "https://m2egames.itch.io/last-crew-out",
+      "image": "https://m2e.games/assets/lco-cover-mars.jpg",
+      "description": "100 crews race from Mars to Enceladus. The last crew out keeps the ship.",
       "genre": ["Action", "Space"],
       "gamePlatform": "Web browser",
       "playMode": "SinglePlayer",
@@ -107,31 +107,115 @@ window.__revealFailsafe = setTimeout(function () {
       <span class="brand__text">M2E</span>
     </a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="#last-crew-out">Last Crew Out</a>
       <a href="#mission-to-enceladus">Mission To Enceladus</a>
+      <a href="#last-crew-out">Last Crew Out</a>
       <a href="#next">What's next</a>
       <a href="#out-there">Out There</a>
       <a href="#about">About M2E</a>
       <a href="#careers">Careers</a>
     </nav>
-    <a class="btn btn--sm" href="https://m2egames.itch.io/last-crew-out-demo" target="_blank" rel="noopener">Play free</a>
+    <button class="nav__sound" id="sound" type="button" hidden></button>
+    <a class="btn btn--sm" href="https://m2egames.itch.io/mission-to-enceladus-demo" target="_blank" rel="noopener">Play free</a>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- ── Last Crew Out: what it is, in one look ───────────────────── -->
-  <section class="hero" id="last-crew-out">
+  <!-- ── Mission To Enceladus: what it is, in one look ────────────── -->
+  <section class="hero hero--mte" id="mission-to-enceladus">
     <!-- script.js fades a moving version in over this picture. -->
-    <div class="hero__media" id="hero-media">
+    <div class="hero__media" data-loop="/assets/mte-loop">
       <picture>
-        <source media="(max-width: 860px)" srcset="/assets/hero-ship-small.webp" type="image/webp" width="1000" height="824">
-        <img src="/assets/hero-ship.webp" alt="A spacecraft with gold and silver tanks fires its engines above Mars." width="1920" height="1080" fetchpriority="high">
+        <source media="(max-width: 860px)" srcset="/assets/mte-hero-small.webp" type="image/webp" width="1000" height="824">
+        <img src="/assets/mte-hero.webp" alt="An astronaut lifts a huge block of ice in an ice canyon, with Saturn and its rings behind." width="1920" height="1080" fetchpriority="high">
       </picture>
     </div>
     <div class="wrap hero__inner">
-      <p class="eyebrow">Season 2 is out now on itch.io</p>
-      <h1><span class="hero__name">Last Crew Out</span> <span class="hero__deal"><span>100 crews. One ship.</span> <span>The last crew out keeps it.</span></span></h1>
+      <p class="eyebrow">New game, out now on itch.io</p>
+      <h1><span class="hero__name hero__name--two"><span>Mission To</span> Enceladus</span> <span class="hero__deal"><span>Haul it, keep it.</span> <span>Miss the lander, lose it all.</span></span></h1>
+      <p class="lede">
+        You’re on a moon of Saturn, and your ride home leaves in two and a half minutes.
+        Everything you get into the ring goes home with you.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--lg" href="https://m2egames.itch.io/mission-to-enceladus-demo" target="_blank" rel="noopener">Play 2 levels free</a>
+        <a class="btn btn--lg btn--ghost" href="https://m2egames.itch.io/mission-to-enceladus" target="_blank" rel="noopener">Get the full game, $5.99</a>
+      </div>
+      <p class="hero__meta">The demo plays in your browser. No download, no sign-up.</p>
+      <a class="hero__new" href="#last-crew-out"><b>Also out</b> <span>Last Crew Out: 100 crews, one ship<span data-until="2027-01-02T12:00:00-06:00" hidden>, half price right now</span></span></a>
+    </div>
+  </section>
+
+  <!-- ── Mission To Enceladus: trailer and both seasons ───────────── -->
+  <section class="section section--tight" id="long-haul">
+    <div class="wrap">
+      <div class="game">
+        <a class="trailer trailer--titled" href="https://www.youtube.com/watch?v=eLQXaAhZMG8" data-video="eLQXaAhZMG8" target="_blank" rel="noopener">
+          <img src="/assets/trailer-mte.webp" alt="Mission To Enceladus trailer" width="1280" height="720" loading="lazy" decoding="async">
+          <span class="trailer__play" aria-hidden="true"></span>
+          <span class="trailer__label">Watch the trailer, 42 seconds</span>
+        </a>
+        <div>
+          <p class="eyebrow">Two seasons in one game</p>
+          <h2 class="section__title">The lander won’t wait for you.</h2>
+          <p class="section__sub">
+            Season 1 is four levels on the ice, and then it keeps going for as long as you dare.
+            Season 2 is one long haul: launch from Earth, dive past Jupiter, fill your ship on Enceladus and sell the water at Mars.
+          </p>
+          <dl class="how">
+            <div><dt>Play with</dt><dd>A keyboard, or an Xbox, PlayStation or similar controller. One player</dd></div>
+            <div><dt>Free demo</dt><dd>The first two levels, in your browser</dd></div>
+            <div><dt>Full game</dt><dd>Both seasons for $5.99. Download it and play offline</dd></div>
+          </dl>
+        </div>
+      </div>
+      <ol class="rounds rounds--game">
+        <li class="round reveal">
+          <div class="round__pic">
+            <img src="/assets/mte-ice.webp" alt="An astronaut carries a block of ice across a frozen canyon toward a lander, with 45 seconds left." width="960" height="540" loading="lazy" decoding="async">
+          </div>
+          <div class="round__text">
+            <p class="round__place">Season 1 &middot; Enceladus</p>
+            <h3>Beat the launch clock</h3>
+            <p class="round__rule">Cut ice, carry it, tow it or throw it into the ring. Four levels, then it never stops.</p>
+          </div>
+        </li>
+        <li class="round reveal">
+          <div class="round__pic">
+            <img src="/assets/mte-jupiter.webp" alt="A ship skims the cloud tops of Jupiter." width="960" height="540" loading="lazy" decoding="async">
+          </div>
+          <div class="round__text">
+            <p class="round__place">Season 2 &middot; Jupiter</p>
+            <h3>Dive for speed</h3>
+            <p class="round__rule">Lower is faster, and faster is money. Too low, and you burn.</p>
+          </div>
+        </li>
+        <li class="round reveal">
+          <div class="round__pic">
+            <img src="/assets/mte-mars.webp" alt="A lander stands on a lit pad on Mars, next to a group of white domes." width="960" height="540" loading="lazy" decoding="async">
+          </div>
+          <div class="round__text">
+            <p class="round__place">Season 2 &middot; Mars</p>
+            <h3>Sell it, or risk it</h3>
+            <p class="round__rule">Sell your water safely in orbit, or ride it down through the fire for a lot more.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ── Last Crew Out: what it is, in one look ───────────────────── -->
+  <section class="hero hero--second" id="last-crew-out">
+    <!-- script.js fades a moving version in over this picture. -->
+    <div class="hero__media" data-loop="/assets/hero-loop">
+      <picture>
+        <source media="(max-width: 860px)" srcset="/assets/hero-ship-small.webp" type="image/webp" width="1000" height="824">
+        <img src="/assets/hero-ship.webp" alt="A spacecraft with gold and silver tanks fires its engines above Mars." width="1920" height="1080" loading="lazy" decoding="async">
+      </picture>
+    </div>
+    <div class="wrap hero__inner">
+      <p class="eyebrow">Our first game, now with Season 2</p>
+      <h2><span class="hero__name">Last Crew Out</span> <span class="hero__deal"><span>100 crews. One ship.</span> <span>The last crew out keeps it.</span></span></h2>
       <p class="lede">
         Drive, fly and drill through twelve rounds from Mars to Enceladus. After each one,
         take the money and leave, or risk it all and fly on.
@@ -140,8 +224,7 @@ window.__revealFailsafe = setTimeout(function () {
         <a class="btn btn--lg" href="https://m2egames.itch.io/last-crew-out-demo" target="_blank" rel="noopener">Play 2 rounds free</a>
         <a class="btn btn--lg btn--ghost" href="https://m2egames.itch.io/last-crew-out" target="_blank" rel="noopener">Get the full game, $4.99</a>
       </div>
-      <p class="hero__meta">The demo plays in your browser. No download, no sign-up.</p>
-      <a class="hero__new" href="#mission-to-enceladus"><b>New game</b> <span>Mission To Enceladus: haul ice, beat the launch clock</span></a>
+      <p class="hero__meta">The demo plays in your browser. No download, no sign-up.<span data-until="2027-01-02T12:00:00-06:00" hidden> The full game is half price right now, $2.49.</span></p>
     </div>
   </section>
 
@@ -364,76 +447,17 @@ window.__revealFailsafe = setTimeout(function () {
     </div>
   </section>
 
-  <!-- ── Mission To Enceladus ─────────────────────────────────────── -->
-  <section class="section section--tight" id="mission-to-enceladus">
-    <div class="wrap">
-      <div class="game">
-        <a class="trailer trailer--titled" href="https://www.youtube.com/watch?v=eLQXaAhZMG8" data-video="eLQXaAhZMG8" target="_blank" rel="noopener">
-          <img src="/assets/trailer-mte.webp" alt="Mission To Enceladus trailer" width="1280" height="720" loading="lazy" decoding="async">
-          <span class="trailer__play" aria-hidden="true"></span>
-          <span class="trailer__label">Watch the trailer, 42 seconds</span>
-        </a>
-        <div>
-          <p class="eyebrow">New game, out now on itch.io</p>
-          <h2 class="section__title">Mission To Enceladus</h2>
-          <p class="game__deal"><span>Haul it, keep it.</span> <span>Miss the lander, lose it all.</span></p>
-          <p class="section__sub">
-            You are on a moon of Saturn, and the clock is running. Everything you get into the ring goes home with you.
-            In Season 2 you launch from Earth, dive past Jupiter, fill your ship with ice and sell the water at Mars.
-          </p>
-          <div class="game__cta">
-            <a class="btn btn--lg" href="https://m2egames.itch.io/mission-to-enceladus-demo" target="_blank" rel="noopener">Play 2 levels free</a>
-            <a class="btn btn--lg btn--ghost" href="https://m2egames.itch.io/mission-to-enceladus" target="_blank" rel="noopener">Get the full game, $5.99</a>
-          </div>
-          <p class="game__meta">The demo plays in your browser. One player, with a keyboard or an Xbox, PlayStation or similar controller.</p>
-        </div>
-      </div>
-      <ol class="rounds rounds--game">
-        <li class="round reveal">
-          <div class="round__pic">
-            <img src="/assets/mte-ice.webp" alt="An astronaut carries a block of ice across a frozen canyon toward a lander, with 45 seconds left." width="960" height="540" loading="lazy" decoding="async">
-          </div>
-          <div class="round__text">
-            <p class="round__place">Season 1 &middot; Enceladus</p>
-            <h3>Beat the launch clock</h3>
-            <p class="round__rule">Cut ice, carry it, tow it or throw it into the ring. Four levels, then it never stops.</p>
-          </div>
-        </li>
-        <li class="round reveal">
-          <div class="round__pic">
-            <img src="/assets/mte-jupiter.webp" alt="A ship skims the cloud tops of Jupiter." width="960" height="540" loading="lazy" decoding="async">
-          </div>
-          <div class="round__text">
-            <p class="round__place">Season 2 &middot; Jupiter</p>
-            <h3>Dive for speed</h3>
-            <p class="round__rule">Lower is faster, and faster is money. Too low, and you burn.</p>
-          </div>
-        </li>
-        <li class="round reveal">
-          <div class="round__pic">
-            <img src="/assets/mte-mars.webp" alt="A lander stands on a lit pad on Mars, next to a group of white domes." width="960" height="540" loading="lazy" decoding="async">
-          </div>
-          <div class="round__text">
-            <p class="round__place">Season 2 &middot; Mars</p>
-            <h3>Sell it, or risk it</h3>
-            <p class="round__rule">Sell your water safely in orbit, or ride it down through the fire for a lot more.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
   <!-- ── What's next ──────────────────────────────────────────────── -->
   <section class="section section--tight" id="next">
     <div class="wrap">
       <p class="eyebrow">What's next</p>
       <h2 class="section__title">Next stop, Steam.</h2>
-      <p class="section__sub">Twelve rounds are out now. We plan to bring Last Crew Out to Steam in February, and more games will follow.</p>
+      <p class="section__sub">Both games are on itch.io now. We plan to bring Last Crew Out to Steam in February, and more games will follow.</p>
 
       <ol class="road">
-        <li class="road__stop"><p class="road__when">December 2026</p><h3>Season 1</h3><p>Six rounds, Mars to Jupiter, on itch.io.</p></li>
-        <li class="road__stop is-now"><p class="road__when">Now</p><h3>Season 2</h3><p>Twelve rounds in all, for $4.99. Free if you already own the game.</p><p><a href="#mission-to-enceladus">Mission To Enceladus</a>, our second game, is out too.</p></li>
-        <li class="road__stop"><p class="road__when">February 2027</p><h3>Steam</h3><p>Our planned release on Steam, for PC.</p></li>
+        <li class="road__stop"><p class="road__when">December 2026</p><h3>Last Crew Out</h3><p>Our first game, on itch.io.</p></li>
+        <li class="road__stop is-now"><p class="road__when">Now</p><h3>Two games out</h3><p><a href="#mission-to-enceladus">Mission To Enceladus</a> is new, and <a href="#last-crew-out">Last Crew Out</a> has its second season.</p></li>
+        <li class="road__stop"><p class="road__when">February 2027</p><h3>Steam</h3><p>Our planned release of Last Crew Out on Steam, for PC.</p></li>
         <li class="road__stop"><p class="road__when">After that</p><h3>More games</h3><p><a href="#out-there">Out There</a> is in development now, and more will follow.</p></li>
       </ol>
 
@@ -642,6 +666,6 @@ window.__revealFailsafe = setTimeout(function () {
   </div>
 </footer>
 
-<script src="/script.js?v=6" defer></script>
+<script src="/script.js?v=7" defer></script>
 </body>
 </html>
