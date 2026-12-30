@@ -378,6 +378,9 @@ a:hover { color: var(--cyan-dim); }
   font-size: .9rem;
 }
 .trailer.is-playing .trailer__play, .trailer.is-playing .trailer__label { display: none; }
+/* This picture has the name across the middle, so the play button sits in the corner below it. */
+.trailer--titled .trailer__play { left: 3%; top: auto; bottom: 4.5%; width: auto; height: 18%; margin: 0; aspect-ratio: 1; }
+.trailer--titled .trailer__play::after { left: 37%; top: 29%; width: 36%; height: 42%; border: 0; background: var(--navy-900); clip-path: polygon(0 0, 100% 50%, 0 100%); }
 
 .deals { display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; margin-top: 1.75rem; }
 .deal {
@@ -404,8 +407,6 @@ a:hover { color: var(--cyan-dim); }
 .hero__new span { text-decoration: underline; text-decoration-color: var(--line-hi); text-underline-offset: .25em; }
 .hero__new:hover span { text-decoration-color: var(--cyan); }
 .game { display: grid; gap: clamp(1.75rem, 4vw, 3.5rem); grid-template-columns: 1.1fr 1fr; align-items: center; }
-.game__art { display: block; border: 1px solid var(--line-hi); border-radius: var(--r); overflow: hidden; }
-.game__art img { display: block; width: 100%; height: auto; }
 .game__deal { margin-top: .8rem; font-family: var(--game); font-size: clamp(1.25rem, 1rem + 1vw, 1.65rem); line-height: 1.25; color: #ffb27a; }
 .game__deal span { display: block; }
 .game__cta { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 1.7rem; }
