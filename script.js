@@ -77,9 +77,8 @@
     }
   }
 
-  // The trailer loads from YouTube only when someone asks for it. Without this script the link opens YouTube.
-  var trailer = document.getElementById('trailer');
-  if (trailer) {
+  // A trailer loads from YouTube only when someone asks for it. Without this script the link opens YouTube.
+  document.querySelectorAll('.trailer[data-video]').forEach(function (trailer) {
     trailer.addEventListener('click', function (event) {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;
       event.preventDefault();
@@ -87,14 +86,14 @@
       box.className = 'trailer is-playing';
       var frame = document.createElement('iframe');
       frame.src = 'https://www.youtube-nocookie.com/embed/' + trailer.dataset.video + '?autoplay=1&rel=0';
-      frame.title = 'Last Crew Out trailer';
+      frame.title = trailer.querySelector('img').alt;
       frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       frame.allowFullscreen = true;
       box.appendChild(frame);
       trailer.replaceWith(box);
       frame.focus();
     });
-  }
+  });
 
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
