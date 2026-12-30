@@ -397,6 +397,23 @@ a:hover { color: var(--cyan-dim); }
 @media (max-width: 960px) { .watch { grid-template-columns: 1fr; } }
 @media (max-width: 480px) { .deals { grid-template-columns: 1fr; } }
 
+/* ── Mission To Enceladus ────────────────────────────────────────── */
+
+.hero__new { display: inline-flex; align-items: center; gap: .7rem; margin-top: 1.5rem; color: var(--ink); text-decoration: none; }
+.hero__new b { flex: none; padding: .15em .6em; border-radius: var(--r); background: var(--ember); color: #160803; font-size: .92rem; }
+.hero__new span { text-decoration: underline; text-decoration-color: var(--line-hi); text-underline-offset: .25em; }
+.hero__new:hover span { text-decoration-color: var(--cyan); }
+.game { display: grid; gap: clamp(1.75rem, 4vw, 3.5rem); grid-template-columns: 1.1fr 1fr; align-items: center; }
+.game__art { display: block; border: 1px solid var(--line-hi); border-radius: var(--r); overflow: hidden; }
+.game__art img { display: block; width: 100%; height: auto; }
+.game__deal { margin-top: .8rem; font-family: var(--game); font-size: clamp(1.25rem, 1rem + 1vw, 1.65rem); line-height: 1.25; color: #ffb27a; }
+.game__deal span { display: block; }
+.game__cta { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 1.7rem; }
+.game__meta { margin-top: 1.1rem; font-size: .95rem; color: var(--ink-mid); }
+.rounds--game { margin-top: clamp(2rem, 4vw, 3rem); }
+.round h3 { margin: .3rem 0 0; font-size: 1.3rem; line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+@media (max-width: 860px) { .game { grid-template-columns: 1fr; } .game__cta .btn { flex: 1 1 15rem; } }
+
 /* ── What's next ─────────────────────────────────────────────────── */
 
 .road { list-style: none; padding: 0; margin: clamp(2.5rem, 5vw, 3.5rem) 0 0; display: grid; grid-template-columns: repeat(4, 1fr); }
